@@ -1,0 +1,43 @@
+project_id = "cgkhmoskiaibyeifbpng"
+
+[functions.verify-token-ownership]
+verify_jwt = false
+
+[functions.fetch-token-metadata]
+verify_jwt = false
+
+[functions.fetch-pumpfun-tokens]
+verify_jwt = false
+
+[functions.scan-token-holders]
+verify_jwt = false
+
+[functions.execute-rewards]
+verify_jwt = false
+
+[functions.claim-creator-rewards]
+verify_jwt = false
+
+[functions.auto-run-rewards]
+verify_jwt = false
+
+[functions.get-wallet-balance]
+verify_jwt = false
+
+[functions.send-2fa-code]
+verify_jwt = false
+
+[functions.verify-admin]
+verify_jwt = false
+
+[functions.encrypt-wallet]
+verify_jwt = false
+
+[functions.decrypt-wallet]
+verify_jwt = false
+
+[functions.telegram-notify]
+verify_jwt = false
+
+[functions.check-ata-status]
+verify_jwt = false
